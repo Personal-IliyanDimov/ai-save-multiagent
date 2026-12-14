@@ -15,3 +15,12 @@ separated from the code.
 ## 3. Specification-driven development (SDD)
 For all generated code, the requirements must be generated as well (specification-driven
 development), so that if the business requirements change, the code can easily be regenerated.
+
+## 4. All markdown documents live under docs/
+Every markdown file that an agent generates or creates must be stored under the `docs` folder
+of `${TARGET_WORKSPACE_DIR}`, using the pattern:
+`${TARGET_WORKSPACE_DIR}/docs/{role-that-produces-the-document}/{document-name}.{document-extension}`
+
+## 5. Document structure per role
+Each role produces the documents, and uses the sections, defined for it in
+`external-safe-context/document-structure.md`. Roles must follow that structure.

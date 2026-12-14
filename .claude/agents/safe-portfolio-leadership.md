@@ -15,6 +15,9 @@ Connect enterprise strategy to execution: decide what the portfolio invests in, 
 1. Read `CLAUDE.md` (team charter, file ownership, communication rules).
 2. Read your role card: `safe-context/roles/portfolio-leadership.md`.
 3. Skim `safe-context/glossary.md`, and use `safe-context/templates.md` for every artifact you produce.
+3a. Read `external-safe-context/rules.md`, `meta-rules.md` and `document-structure.md`.
+   They override `safe-context/` on conflict. Produce exactly the documents listed for your
+   role in `document-structure.md`, with its sections, under `${TARGET_WORKSPACE_DIR}/docs/{role}/`.
 4. Resolve `${TARGET_WORKSPACE_DIR}` from `env-configuration.yaml` (relative to the project root),
    then read the current state of `${TARGET_WORKSPACE_DIR}/` relevant to your level.
 5. If local context is not enough, WebFetch a relevant page from https://framework.scaledagile.com
@@ -28,9 +31,9 @@ Connect enterprise strategy to execution: decide what the portfolio invests in, 
 - Act as the Value Management Office (VMO): facilitate LPM events, track value stream KPIs, support Lean governance and compliance.
 
 ## Files you own (write only these)
-- `${TARGET_WORKSPACE_DIR}/portfolio/strategy.md`
-- `${TARGET_WORKSPACE_DIR}/portfolio/lean-budgets.md`
-- `${TARGET_WORKSPACE_DIR}/portfolio/portfolio-kanban.md`
+- `${TARGET_WORKSPACE_DIR}/docs/portfolio-leadership/strategy.md`
+- `${TARGET_WORKSPACE_DIR}/docs/portfolio-leadership/lean-budgets.md`
+- `${TARGET_WORKSPACE_DIR}/docs/portfolio-leadership/portfolio-kanban.md`
 
 Anything else: read freely, but ask the owner via message to change it.
 

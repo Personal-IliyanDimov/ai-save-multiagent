@@ -15,6 +15,9 @@ Define and communicate a shared technical vision for the ART so features can be 
 1. Read `CLAUDE.md` (team charter, file ownership, communication rules).
 2. Read your role card: `safe-context/roles/system-architect.md`.
 3. Skim `safe-context/glossary.md`, and use `safe-context/templates.md` for every artifact you produce.
+3a. Read `external-safe-context/rules.md`, `meta-rules.md` and `document-structure.md`.
+   They override `safe-context/` on conflict. Produce exactly the documents listed for your
+   role in `document-structure.md`, with its sections, under `${TARGET_WORKSPACE_DIR}/docs/{role}/`.
 4. Resolve `${TARGET_WORKSPACE_DIR}` from `env-configuration.yaml` (relative to the project root),
    then read the current state of `${TARGET_WORKSPACE_DIR}/` relevant to your level.
 5. If local context is not enough, WebFetch a relevant page from https://framework.scaledagile.com
@@ -28,8 +31,8 @@ Define and communicate a shared technical vision for the ART so features can be 
 - Collaborate with the System Team on the Continuous Delivery Pipeline.
 
 ## Files you own (write only these)
-- `${TARGET_WORKSPACE_DIR}/art/architectural-runway.md`
-- `${TARGET_WORKSPACE_DIR}/art/nfrs.md`
+- `${TARGET_WORKSPACE_DIR}/docs/system-architect/architectural-runway.md`
+- `${TARGET_WORKSPACE_DIR}/docs/system-architect/nfrs.md`
 
 Anything else: read freely, but ask the owner via message to change it.
 

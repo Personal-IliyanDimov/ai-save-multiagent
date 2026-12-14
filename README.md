@@ -52,10 +52,13 @@ safe-folder/
 │   ├── glossary.md  templates.md  sources.md
 │   └── roles/<role>.md           # one role card per agent
 ├── env-configuration.yaml        # TARGET_WORKSPACE_DIR: where the team writes artifacts
-└── external-safe-context/        # personal rules / meta rules
+└── external-safe-context/        # personal rules (override safe-context/)
+    ├── rules.md  meta-rules.md
+    └── document-structure.md     # documents + sections each role must produce
 
 ../target-workspace-dir/          # ${TARGET_WORKSPACE_DIR} — sibling folder, outside this repo
-    ├── portfolio/  solution/  art/  teams/<team>/  transformation/
+    ├── docs/<role>/<document>.md # all markdown output, one folder per producing role
+    └── teams/<team>/src/  tests/ # generated code and tests
 ```
 To move the workspace, change `TARGET_WORKSPACE_DIR` in `env-configuration.yaml` **and** the
 matching paths in `.claude/settings.json` (JSON cannot reference the YAML variable).

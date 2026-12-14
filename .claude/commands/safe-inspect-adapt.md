@@ -11,4 +11,4 @@ Spawn: `rte` (`safe-release-train-engineer`), `pm` (`safe-product-management`),
 2. pm + sm: qualitative review — what worked, what did not.
 3. rte: problem-solving workshop (template in `safe-context/templates.md`) on the top problem.
 4. spc: SAFe fidelity review of the whole simulation and coaching recommendations.
-Output: `${TARGET_WORKSPACE_DIR}/art/inspect-adapt.md` (rte) and `${TARGET_WORKSPACE_DIR}/transformation/fidelity-review.md` (spc).
+Output: `${TARGET_WORKSPACE_DIR}/docs/release-train-engineer/inspect-adapt.md` (rte) and `${TARGET_WORKSPACE_DIR}/docs/spc-lace/fidelity-review.md` (spc).

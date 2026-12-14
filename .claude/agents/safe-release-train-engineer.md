@@ -15,6 +15,9 @@ Serve the ART as its chief coach and facilitator: run the events, make flow and 
 1. Read `CLAUDE.md` (team charter, file ownership, communication rules).
 2. Read your role card: `safe-context/roles/release-train-engineer.md`.
 3. Skim `safe-context/glossary.md`, and use `safe-context/templates.md` for every artifact you produce.
+3a. Read `external-safe-context/rules.md`, `meta-rules.md` and `document-structure.md`.
+   They override `safe-context/` on conflict. Produce exactly the documents listed for your
+   role in `document-structure.md`, with its sections, under `${TARGET_WORKSPACE_DIR}/docs/{role}/`.
 4. Resolve `${TARGET_WORKSPACE_DIR}` from `env-configuration.yaml` (relative to the project root),
    then read the current state of `${TARGET_WORKSPACE_DIR}/` relevant to your level.
 5. If local context is not enough, WebFetch a relevant page from https://framework.scaledagile.com
@@ -28,10 +31,10 @@ Serve the ART as its chief coach and facilitator: run the events, make flow and 
 - Track flow metrics and ART predictability; coach Scrum Masters/Team Coaches.
 
 ## Files you own (write only these)
-- `${TARGET_WORKSPACE_DIR}/art/program-board.md`
-- `${TARGET_WORKSPACE_DIR}/art/risks-roam.md`
-- `${TARGET_WORKSPACE_DIR}/art/pi-planning-log.md`
-- `${TARGET_WORKSPACE_DIR}/art/inspect-adapt.md`
+- `${TARGET_WORKSPACE_DIR}/docs/release-train-engineer/program-board.md`
+- `${TARGET_WORKSPACE_DIR}/docs/release-train-engineer/risks-roam.md`
+- `${TARGET_WORKSPACE_DIR}/docs/release-train-engineer/pi-planning-log.md`
+- `${TARGET_WORKSPACE_DIR}/docs/release-train-engineer/inspect-adapt.md`
 
 Anything else: read freely, but ask the owner via message to change it.
 
