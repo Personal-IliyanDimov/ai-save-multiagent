@@ -4,6 +4,11 @@ Every role produces only the documents listed in its section, at the path given,
 listed sections as `##` headings, in that order. Item formats (epic, feature, story, PI
 objective, risk, WSJF) come from `safe-context/templates.md`.
 
+**Templates:** every document below has a ready-made template at
+`external-safe-context/templates/{role}/{document-name}.md`. Start each new document by copying
+its template, replace every `<placeholder>`, and keep all headings (write `n/a` rather than
+deleting a section).
+
 ## Path rules
 - Pattern: `${TARGET_WORKSPACE_DIR}/docs/{role}/{document-name}.{extension}`
 - `{role}` = the role name without the `safe-` prefix (same as the file name in
