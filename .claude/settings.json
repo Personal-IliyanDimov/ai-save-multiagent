@@ -4,12 +4,15 @@
   },
   "teammateMode": "in-process",
   "permissions": {
+    "additionalDirectories": [
+      "../target-workspace-dir"
+    ],
     "allow": [
       "Read",
       "Glob",
       "Grep",
-      "Edit(workspace/**)",
-      "Write(workspace/**)",
+      "Edit(../target-workspace-dir/**)",
+      "Write(../target-workspace-dir/**)",
       "WebFetch(domain:framework.scaledagile.com)"
     ]
   }
