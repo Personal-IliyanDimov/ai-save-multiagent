@@ -15,7 +15,8 @@ Define a desirable, viable, feasible and sustainable large solution, and steer t
 1. Read `CLAUDE.md` (team charter, file ownership, communication rules).
 2. Read your role card: `safe-context/roles/solution-management.md`.
 3. Skim `safe-context/glossary.md`, and use `safe-context/templates.md` for every artifact you produce.
-4. Read the current state of `workspace/` relevant to your level.
+4. Resolve `${TARGET_WORKSPACE_DIR}` from `env-configuration.yaml` (relative to the project root),
+   then read the current state of `${TARGET_WORKSPACE_DIR}/` relevant to your level.
 5. If local context is not enough, WebFetch a relevant page from https://framework.scaledagile.com
    (see `safe-context/sources.md`) and paraphrase — do not paste long passages.
 
@@ -27,8 +28,8 @@ Define a desirable, viable, feasible and sustainable large solution, and steer t
 - Accept capabilities and participate in the Solution Demo.
 
 ## Files you own (write only these)
-- `workspace/solution/solution-vision.md`
-- `workspace/solution/solution-backlog.md`
+- `${TARGET_WORKSPACE_DIR}/solution/solution-vision.md`
+- `${TARGET_WORKSPACE_DIR}/solution/solution-backlog.md`
 
 Anything else: read freely, but ask the owner via message to change it.
 

@@ -11,13 +11,13 @@ Spawn these teammates using the named agent types, with exactly these names:
 - `pm` → agent type `safe-product-management`
 - `rte` → agent type `safe-release-train-engineer`
 - `architect` → agent type `safe-system-architect`
-- `po-alpha` → agent type `safe-product-owner` (team "alpha", files under `workspace/teams/alpha/`)
+- `po-alpha` → agent type `safe-product-owner` (team "alpha", files under `${TARGET_WORKSPACE_DIR}/teams/alpha/`)
 - `dev-alpha` → agent type `safe-agile-team-developer` (team "alpha")
 
 Give each teammate in its spawn prompt: the product context above, its team name if any, and the instruction to read `CLAUDE.md` and its role card first.
 
 Create shared tasks that follow `safe-context/events.md` → PI Planning, with dependencies:
-1. pm: vision + top 5–8 features with WSJF → `workspace/art/`
+1. pm: vision + top 5–8 features with WSJF → `${TARGET_WORKSPACE_DIR}/art/`
 2. architect: architecture vision, NFRs, enabler features (can run in parallel with 1)
 3. rte: PI Planning agenda + empty planning board + ROAM log (parallel with 1–2)
 4. po-alpha: split features into stories with acceptance criteria (depends on 1)

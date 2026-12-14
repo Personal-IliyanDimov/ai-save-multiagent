@@ -9,7 +9,7 @@ Spawn:
 - `ste` → `safe-solution-train-engineer`
 - `sol-mgmt` → `safe-solution-management`
 - `sol-arch` → `safe-solution-architect`
-- `rte-a` → `safe-release-train-engineer` (ART "A", files under `workspace/art/`)
+- `rte-a` → `safe-release-train-engineer` (ART "A", files under `${TARGET_WORKSPACE_DIR}/art/`)
 - `pm-a` → `safe-product-management` (ART "A")
 
 Assume a second ART "B" and one supplier exist; the lead role-plays them only when asked.

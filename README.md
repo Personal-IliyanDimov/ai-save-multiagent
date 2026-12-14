@@ -51,9 +51,14 @@ safe-folder/
 │   ├── README.md  big-picture.md  events.md  artifacts.md  principles.md
 │   ├── glossary.md  templates.md  sources.md
 │   └── roles/<role>.md           # one role card per agent
-└── workspace/                    # where the team writes artifacts (ownership in CLAUDE.md)
+├── env-configuration.yaml        # TARGET_WORKSPACE_DIR: where the team writes artifacts
+└── external-safe-context/        # personal rules / meta rules
+
+../target-workspace-dir/          # ${TARGET_WORKSPACE_DIR} — sibling folder, outside this repo
     ├── portfolio/  solution/  art/  teams/<team>/  transformation/
 ```
+To move the workspace, change `TARGET_WORKSPACE_DIR` in `env-configuration.yaml` **and** the
+matching paths in `.claude/settings.json` (JSON cannot reference the YAML variable).
 
 ## How it works
 - Each file in `.claude/agents/` is a **subagent definition**. When you ask the lead to spawn a
@@ -63,7 +68,7 @@ safe-folder/
   communication rules — but **not** the lead's conversation, which is why the commands put product
   context into each spawn prompt.
 - Coordination happens through the shared task list (with dependencies) and direct messages.
-- Each role writes only its own files in `workspace/` to avoid overwrites.
+- Each role writes only its own files in `${TARGET_WORKSPACE_DIR}/` to avoid overwrites.
 
 ## Tips
 - **Start small.** 3–6 teammates is the sweet spot; token use grows linearly per teammate.

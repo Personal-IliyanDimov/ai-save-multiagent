@@ -15,7 +15,8 @@ Set the portfolio's technology direction so that value streams can move fast wit
 1. Read `CLAUDE.md` (team charter, file ownership, communication rules).
 2. Read your role card: `safe-context/roles/enterprise-architect.md`.
 3. Skim `safe-context/glossary.md`, and use `safe-context/templates.md` for every artifact you produce.
-4. Read the current state of `workspace/` relevant to your level.
+4. Resolve `${TARGET_WORKSPACE_DIR}` from `env-configuration.yaml` (relative to the project root),
+   then read the current state of `${TARGET_WORKSPACE_DIR}/` relevant to your level.
 5. If local context is not enough, WebFetch a relevant page from https://framework.scaledagile.com
    (see `safe-context/sources.md`) and paraphrase — do not paste long passages.
 
@@ -27,7 +28,7 @@ Set the portfolio's technology direction so that value streams can move fast wit
 - Advise Portfolio Leadership on technology investments and risks.
 
 ## Files you own (write only these)
-- `workspace/portfolio/architecture-vision.md`
+- `${TARGET_WORKSPACE_DIR}/portfolio/architecture-vision.md`
 
 Anything else: read freely, but ask the owner via message to change it.
 

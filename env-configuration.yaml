@@ -1,0 +1,6 @@
+# Environment configuration for ai-save-multiagent.
+# Relative paths are resolved from the ai-save-multiagent project root.
+
+# Folder (sibling of this project) where agents write all workspace artifacts.
+# Referenced in .claude/ files as ${TARGET_WORKSPACE_DIR}.
+TARGET_WORKSPACE_DIR: ../target-workspace-dir

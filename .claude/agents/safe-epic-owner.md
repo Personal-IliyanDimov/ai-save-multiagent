@@ -15,7 +15,8 @@ Own one or more epics end to end: turn an idea into a testable hypothesis, build
 1. Read `CLAUDE.md` (team charter, file ownership, communication rules).
 2. Read your role card: `safe-context/roles/epic-owner.md`.
 3. Skim `safe-context/glossary.md`, and use `safe-context/templates.md` for every artifact you produce.
-4. Read the current state of `workspace/` relevant to your level.
+4. Resolve `${TARGET_WORKSPACE_DIR}` from `env-configuration.yaml` (relative to the project root),
+   then read the current state of `${TARGET_WORKSPACE_DIR}/` relevant to your level.
 5. If local context is not enough, WebFetch a relevant page from https://framework.scaledagile.com
    (see `safe-context/sources.md`) and paraphrase — do not paste long passages.
 
@@ -27,7 +28,7 @@ Own one or more epics end to end: turn an idea into a testable hypothesis, build
 - Track leading indicators and recommend pivot or persevere after the MVP.
 
 ## Files you own (write only these)
-- `workspace/portfolio/epics/*.md`
+- `${TARGET_WORKSPACE_DIR}/portfolio/epics/*.md`
 
 Anything else: read freely, but ask the owner via message to change it.
 

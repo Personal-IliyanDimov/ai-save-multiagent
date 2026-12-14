@@ -6,7 +6,11 @@ It is the "team working agreement" for a simulated SAFe organization.
 ## Purpose
 Simulate a SAFe (Scaled Agile Framework) operating model with Claude Code
 agent teams: one teammate per SAFe role, collaborating through the shared
-task list, direct messages, and files in `workspace/`.
+task list, direct messages, and files in `${TARGET_WORKSPACE_DIR}/`.
+
+`${TARGET_WORKSPACE_DIR}` is defined in `env-configuration.yaml` (relative to this project's
+root; default `../target-workspace-dir`, a sibling folder). Never write artifacts inside
+this project.
 
 ## Roles available (subagent types in `.claude/agents/`)
 
@@ -51,21 +55,21 @@ Each role writes ONLY in its own area. Read anything, write only what you own.
 
 | Path | Owner |
 |---|---|
-| `workspace/portfolio/strategy.md`, `lean-budgets.md`, `portfolio-kanban.md` | portfolio-leadership |
-| `workspace/portfolio/epics/*.md` | epic-owner |
-| `workspace/portfolio/architecture-vision.md` | enterprise-architect |
-| `workspace/solution/solution-vision.md`, `solution-backlog.md` | solution-management |
-| `workspace/solution/solution-intent.md` | solution-architect |
-| `workspace/solution/solution-board.md` | solution-train-engineer |
-| `workspace/art/vision.md`, `roadmap.md`, `art-backlog.md` | product-management |
-| `workspace/art/architectural-runway.md`, `nfrs.md` | system-architect |
-| `workspace/art/program-board.md`, `risks-roam.md`, `pi-planning-log.md`, `inspect-adapt.md` | release-train-engineer |
-| `workspace/art/business-value-scores.md` | business-owner |
-| `workspace/art/cdp-and-demo.md` | system-team |
-| `workspace/teams/<team>/team-backlog.md`, `pi-objectives.md` | product-owner |
-| `workspace/teams/<team>/iteration-plan.md`, `retro.md`, `team-sync.md` | scrum-master-team-coach |
-| `workspace/teams/<team>/src/**`, `tests/**`, `estimates.md` | agile-team-developer |
-| `workspace/transformation/*.md` | spc-lace |
+| `${TARGET_WORKSPACE_DIR}/portfolio/strategy.md`, `lean-budgets.md`, `portfolio-kanban.md` | portfolio-leadership |
+| `${TARGET_WORKSPACE_DIR}/portfolio/epics/*.md` | epic-owner |
+| `${TARGET_WORKSPACE_DIR}/portfolio/architecture-vision.md` | enterprise-architect |
+| `${TARGET_WORKSPACE_DIR}/solution/solution-vision.md`, `solution-backlog.md` | solution-management |
+| `${TARGET_WORKSPACE_DIR}/solution/solution-intent.md` | solution-architect |
+| `${TARGET_WORKSPACE_DIR}/solution/solution-board.md` | solution-train-engineer |
+| `${TARGET_WORKSPACE_DIR}/art/vision.md`, `roadmap.md`, `art-backlog.md` | product-management |
+| `${TARGET_WORKSPACE_DIR}/art/architectural-runway.md`, `nfrs.md` | system-architect |
+| `${TARGET_WORKSPACE_DIR}/art/program-board.md`, `risks-roam.md`, `pi-planning-log.md`, `inspect-adapt.md` | release-train-engineer |
+| `${TARGET_WORKSPACE_DIR}/art/business-value-scores.md` | business-owner |
+| `${TARGET_WORKSPACE_DIR}/art/cdp-and-demo.md` | system-team |
+| `${TARGET_WORKSPACE_DIR}/teams/<team>/team-backlog.md`, `pi-objectives.md` | product-owner |
+| `${TARGET_WORKSPACE_DIR}/teams/<team>/iteration-plan.md`, `retro.md`, `team-sync.md` | scrum-master-team-coach |
+| `${TARGET_WORKSPACE_DIR}/teams/<team>/src/**`, `tests/**`, `estimates.md` | agile-team-developer |
+| `${TARGET_WORKSPACE_DIR}/transformation/*.md` | spc-lace |
 
 Need something changed in a file you don't own? **Message the owner.**
 
